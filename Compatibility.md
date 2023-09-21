@@ -7,6 +7,7 @@ There are, however, some mods that require more invasive patches to accomplish t
 ## Known incompatibilities
 
 * [1.20.1] Rubidium addons - on 1.19.2 and earlier these will work. On 1.20.1 there are issues since Embeddium upgraded to a newer version of Sodium, and you should look for Embeddium versions of the same mods (for example, [Embeddium Extra](https://legacy.curseforge.com/minecraft/mc-mods/rubidium-extra/files/4740935) and [TexTrue's Embeddium Options](https://legacy.curseforge.com/minecraft/mc-mods/textrues-embeddium-options)).
+- [1.20.1] Snow Real Magic - uses [mixins into Sodium internals](https://github.com/Snownee/SnowRealMagic/tree/1.20-forge/src/main/java/snownee/snow/mixin/sodium).
 * [1.18.2/1.19.2] Effective - it relies on a mixin into vanilla chunk rendering to know when to display particles. Fixes have already been [provided](https://github.com/bottomtextdanny/Effective-Forge-/pulls) to the mod, but it has not received an update since October 2022.
 * [1.20.1] Flywheel - some Create rendering may not function, [workaround available](https://github.com/embeddedt/embeddium/issues/14). This will be fixed by an upcoming Flywheel update. The issue is simply that it hasn't yet updated to work with Sodium 0.5.2.
 * [1.20.1] Physics Mod - interacts with Sodium code directly, and therefore broke when Embeddium upgraded to Sodium 0.5.2.
