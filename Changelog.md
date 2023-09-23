@@ -1,3 +1,8 @@
+## 0.1.8
+
+* 1.16 & 1.19 - updated to be compatible with latest Oculus version
+* 1.19 & 1.20 - support Forge custom cloud rendering (from Rubidium)
+
 ## 0.1.7
 
 * 1.20 - made an internal change to assist CreativeMD with LittleTiles compatibility
