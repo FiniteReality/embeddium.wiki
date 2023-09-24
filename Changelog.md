@@ -1,7 +1,7 @@
 ## 0.1.9
 
 * 1.16 - hotfix for Magnesium/Rubidium Extras being broken by 0.1.8
-* 1.20 - support new Oculus version
+* 1.20 - **support new Oculus version, restoring shader support**
 * 1.20 - possible fix for some complex blocks occasionally rendering incorrectly on initial chunk load
 * 1.20 - merge Sodium 0.5.3
 
