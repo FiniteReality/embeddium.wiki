@@ -1,3 +1,7 @@
+## 0.1.9
+
+* 1.16 - hotfix for Magnesium/Rubidium Extras being broken by 0.1.8
+
 ## 0.1.8
 
 * 1.16 & 1.19 - updated to be compatible with latest Oculus version
