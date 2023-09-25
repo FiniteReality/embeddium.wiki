@@ -1,3 +1,6 @@
+## 0.1.10
+* 1.19 & 1.20 - update faked Rubidium mod version for addons that updated to the new version
+
 ## 0.1.9
 
 * 1.16 - hotfix for Magnesium/Rubidium Extras being broken by 0.1.8
