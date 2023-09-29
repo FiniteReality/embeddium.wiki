@@ -1,3 +1,7 @@
+## 0.1.11
+
+* 1.18+ - tweak fog shader logic for better parity with vanilla, fixing some mod compat issues
+
 ## 0.1.10
 * 1.19 & 1.20 - update faked Rubidium mod version for addons that updated to the new version
 
