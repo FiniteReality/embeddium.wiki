@@ -1,3 +1,8 @@
+## 0.1.12
+
+* All versions - fix shading being incorrect on objects in the world under certain conditions
+* All versions - significantly improve performance of vanilla's BufferBuilder (preliminary testing suggested a minimum 10-20% improvement around lots of Create blocks)
+
 ## 0.1.11
 
 * 1.18+ - tweak fog shader logic for better parity with vanilla, fixing some mod compat issues
