@@ -1,3 +1,8 @@
+## 0.1.13
+
+* 1.20 - fix issue introduced in 0.1.12 with block shading in inventory
+* 1.20 - fix crash with mods implementing the *new* Sodium vertex API
+
 ## 0.1.12
 
 * All versions - fix shading being incorrect on objects in the world under certain conditions
