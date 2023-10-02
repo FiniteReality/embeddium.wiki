@@ -1,3 +1,7 @@
+## 0.1.14
+
+* All versions - fix crash with Plasmo Voice, and any mod that creates unusual vertex formats
+
 ## 0.1.13
 
 * 1.20 - fix issue introduced in 0.1.12 with block shading in inventory
