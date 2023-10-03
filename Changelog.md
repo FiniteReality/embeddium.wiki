@@ -1,3 +1,8 @@
+## 0.1.15
+
+* 1.19 - handle Forge's AO flag on quads correctly (from Rubidium)
+* 1.19 - fix crash with latest Snow Real Magic version
+
 ## 0.1.14
 
 * All versions - fix crash with Plasmo Voice, and any mod that creates unusual vertex formats
