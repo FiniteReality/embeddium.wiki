@@ -2,6 +2,7 @@
 
 * 1.19 - handle Forge's AO flag on quads correctly (from Rubidium)
 * 1.19 - fix crash with latest Snow Real Magic version
+* 1.20 - fix NullPointerException when rendering some blocks
 
 ## 0.1.14
 
