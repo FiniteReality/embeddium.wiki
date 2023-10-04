@@ -6,6 +6,7 @@ There are, however, some mods that require more invasive patches to accomplish t
 
 ## Known incompatibilities
 
+* Chunk Animator - patches the vanilla renderer to achieve the effect; a dedicated version of the mod would need to be made for Embeddium.
 * [1.20.1] Rubidium addons - on 1.19.2 and earlier these will work. On 1.20.1 there are issues since Embeddium upgraded to a newer version of Sodium, and you should look for Embeddium versions of the same mods (for example, [Embeddium Extra](https://legacy.curseforge.com/minecraft/mc-mods/rubidium-extra/files/4740935) and [TexTrue's Embeddium Options](https://legacy.curseforge.com/minecraft/mc-mods/textrues-embeddium-options)).
 * [1.18.2/1.19.2] Effective - it relies on a mixin into vanilla chunk rendering to know when to display particles. Fixes have already been [provided](https://github.com/bottomtextdanny/Effective-Forge-/pulls) to the mod, but it has not received an update since October 2022.
 * [1.20.1] Physics Mod - interacts with Sodium code directly, and therefore broke when Embeddium upgraded to Sodium 0.5.2.
