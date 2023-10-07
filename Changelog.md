@@ -1,3 +1,8 @@
+## 0.1.16
+
+* 1.20 - fix VSync being broken by Forge on second startup
+* 1.20 - fix model data being retrieved using wrong BlockRenderView
+
 ## 0.1.15
 
 * 1.19 - handle Forge's AO flag on quads correctly (from Rubidium)
