@@ -1,6 +1,10 @@
 ## 0.2.0
 
-* 1.18+ - restore ability to disable Sodium's compact vertex format. This will increase VRAM usage, and will almost certainly have a negative impact on FPS, so the default has not changed. However, disabling it should **fix many issues with z-fighting**, and on 1.20, reduce the flickering seen with dynamic lights mods. Note that Iris (and thus Oculus) is hardcoded to assume the compact vertex format is being used, so for compatibility this option will only have an effect if Oculus is not installed. This option can be found in Video Settings -> Performance.
+* 1.18+ - restore ability to disable Sodium's compact vertex format. This will increase VRAM usage, and will almost certainly have a negative impact on FPS, so the default has not changed. However, disabling it should **fix many issues with z-fighting**, and on 1.20, reduce the flickering seen with dynamic lights mods.
+
+  Great care has been taken to avoid breaking addons, but in the case that a Forge addon did break please open an issue. Note that Iris (and thus Oculus) is hardcoded to assume the compact vertex format is being used, so for compatibility this option will only have an effect if Oculus is not installed.
+
+  This option can be found in Video Settings -> Performance.
 * All - prevent game from crashing if config file is corrupt
 * 1.16-1.19 - fix some particles being invisible
 
