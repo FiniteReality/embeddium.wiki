@@ -1,3 +1,8 @@
+## 0.2.1
+
+* 1.20 - tweak the new full-precision vertex format for slightly better performance on some GPUs
+* 1.20 - fix a couple more VertexBufferWriter crashes
+
 ## 0.2.0
 
 * 1.18+ - restore ability to disable Sodium's compact vertex format. This will increase VRAM usage, and will almost certainly have a negative impact on FPS, so the default has not changed. However, disabling it should **fix many issues with z-fighting**, and on 1.20, reduce the flickering seen with dynamic lights mods.
