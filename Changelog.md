@@ -13,6 +13,7 @@ This is a fairly major update for Embeddium on 1.16-1.19. With the addition of t
 * 1.16-1.19 - fix chunks being invisible at some angles (MC-70850) by incorporating a [superseded Sodium 0.4 PR](https://github.com/CaffeineMC/sodium-fabric/pull/1790). Credit to MCRcortex for the original patch.
 * 1.18-1.19 - fix errors while rendering chunks sometimes causing the chunk to be invisible rather than providing proper debug information. 
 * 1.20 - fix Immersive Engineering windmills, etc. teleporting to the same location visually.
+* 1.20 - add Immersive Engineering wire rendering patch from 1.19
 * All versions - fix issue with `Direction.getFacing` returning different results than vanilla sometimes. On 1.16 this caused a crash with Ice & Fire until the latter updated to work around it.
 * All versions - make Sodium act like vanilla with respect to `cullface` on models, this fixes some issues with sides of blocks being invisible.
 * All versions - improve performance of Forge block renderer slightly.
