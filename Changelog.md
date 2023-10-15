@@ -1,3 +1,7 @@
+## 0.2.3
+
+* 1.18 & 1.19 - hotfix for Better Fps - Render Distance's mixin being broken by the occlusion fix.
+
 ## 0.2.2
 
 This is a fairly major update for Embeddium on 1.16-1.19. With the addition of translucency sorting these versions should now, for the most part, have the ability to maintain full visual parity with the vanilla Minecraft renderer.
