@@ -8,6 +8,8 @@ This is a fairly major update for Embeddium on 1.16-1.19. With the addition of t
 
 1.20 versions currently do not support translucency sorting, as internal design changes in Sodium 0.5 mean that the patch cannot be applied directly. Translucency sorting on 1.20+ will be added once the ongoing work in upstream Sodium to add it is finished.
 
+**The [Rubidium Occlusion Culling Fix](https://modrinth.com/mod/occlusion-culling-fix-sodium) mod is obsolete as of this version. Embeddium now fixes the issue itself.**
+
 * 1.16 - improve performance of Flywheel instancing compatibility module
 * 1.16-1.19 - added experimental translucency sorting, disabled by default since it has a performance penalty (the extent depends on your system). When enabled, translucent blocks will render in front of each other correctly (e.g. stained glass on stained glass, or ice in water). Credit to [an abandoned Sodium 0.3 PR](https://github.com/CaffeineMC/sodium-fabric/pull/963) for the core of the 1.18/1.19 implementation, and the old [sodium-forge](https://github.com/spoorn/sodium-forge) repo for inspiration on how to structure the 1.16 implementation.
 * 1.16-1.19 - fix chunks being invisible at some angles (MC-70850) by incorporating a [superseded Sodium 0.4 PR](https://github.com/CaffeineMC/sodium-fabric/pull/1790). Credit to MCRcortex for the original patch.
