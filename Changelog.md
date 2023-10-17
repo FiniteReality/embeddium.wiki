@@ -1,3 +1,7 @@
+## 0.2.4
+
+* 1.16 & 1.18 - fix Forge model data not being loaded correctly for some models (fixes More Red wires not connecting)
+
 ## 0.2.3
 
 * 1.18 & 1.19 - hotfix for Better Fps - Render Distance's mixin being broken by the occlusion fix.
