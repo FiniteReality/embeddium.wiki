@@ -1,3 +1,12 @@
+## 0.2.5
+
+* 1.16-1.19 - completely remove particle culling mixins, as Forge already does this
+* All versions - correctly handle mods requesting chunk rerenders on the wrong thread. This probably fixes many reported rare & random crashes. In particular, it will improve reliability when used alongside Lucent.
+* All versions - cull block entities to match Forge behavior. Possible performance improvement in some modded bases.
+* All versions - new mod logo! Thanks input-Here and CelestialAbyss.
+* 1.18 & 1.19 - rewrite translucency sorting patch. It is no longer dependent on more advanced GPU features, and should thus work on any system Embeddium works on. It has also been moved from Performance to Advanced in video settings, to avoid users thinking enabling it improves performance (the opposite is more likely).
+* 1.20 - added (optional) translucency sorting
+
 ## 0.2.4
 
 * 1.16 & 1.18 - fix Forge model data not being loaded correctly for some models (fixes More Red wires not connecting)
