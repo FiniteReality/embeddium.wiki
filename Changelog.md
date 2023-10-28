@@ -6,6 +6,7 @@
 * All versions - new mod logo! Thanks input-Here and CelestialAbyss.
 * 1.18 & 1.19 - rewrite translucency sorting patch. It is no longer dependent on more advanced GPU features, and should thus work on any system Embeddium works on. It has also been moved from Performance to Advanced in video settings, to avoid users thinking enabling it improves performance (the opposite is more likely).
 * 1.20 - added (optional) translucency sorting
+* 1.20 - fixed custom fluids on Forge rendering with a weird color
 
 ## 0.2.4
 
