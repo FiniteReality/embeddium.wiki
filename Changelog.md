@@ -1,3 +1,8 @@
+## 0.2.6
+
+* 1.16 - update reported Rubidium version to fix launch crash with Rubidium Extra
+* 1.16 - fix vignette mixin being applied in the wrong place
+
 ## 0.2.5
 
 * 1.16-1.19 - completely remove particle culling mixins, as Forge already does this
