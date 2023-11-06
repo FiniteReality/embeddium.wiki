@@ -1,7 +1,17 @@
+## 0.2.7
+
+* 1.16-1.19 - improve robustness of world rendering
+* All versions - work around mods with buggy block entity renderers by refusing to render "removed" block entities
+* All versions - fix chunks being frustum culled (i.e. based on FOV) too aggressively. This fix comes from Sodium's development branch, and will most likely appear in Sodium 0.5.4 on Fabric.
+* 1.18-1.20 - fix vignette option not working on some versions
+* 1.20 - fix multipart models using incorrect model data
+* 1.20 - fix IE wires being invisible from some sides
+* 1.20 - fix rare startup crash with Oculus
+
 ## 0.2.6
 
 * 1.16 - update reported Rubidium version to fix launch crash with Rubidium Extra
-* 1.16 - fix vignette mixin being applied in the wrong place
+* 1.16 - fix vignette option not working
 
 ## 0.2.5
 
