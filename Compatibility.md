@@ -1,10 +1,20 @@
-In order to avoid confusion and frustration over Embeddium's mod compatibility policy, this document aims to provide objective categorization of interactions between Embeddium and other mods, and outline the exact support policy for each.
+The overwhelming majority of mods are regular content mods that do not patch vanilla chunk rendering or access Rubidium/Embeddium internals directly. For the most part, these mods are expected to work out of the box,.
 
-The overwhelming majority of mods are regular content mods that do not patch vanilla chunk rendering, Rubidium chunk rendering, or access Rubidium internals directly. For the most part, these mods are expected to work out of the box, and if there are issues, it is usually Embeddium's fault, and should be reported to Embeddium.
+There are, however, some mods that require more invasive patches to accomplish their rendering. It is usually not trivial to support these mods from Embeddium's end as it would require custom logic to be added for each mod (which is not maintainable long-term). Often, the issue is relatively easy for the other mod to solve themselves, and I am happy to get in touch with these mod developers to help them fix these issues.
 
-There are, however, some mods that require more invasive patches to accomplish their rendering. It is usually not trivial to support these mods from Embeddium's end as it would require custom logic to be added for each mod (which is not maintainable long-term). Often, the issue is relatively easy to solve from the other mod's end, and I am happy to work with developers to provide suggestions to reimplement their code in a manner that works regardless of whether or not Embeddium is installed.
+## Fabric mods (Sinytra Connector)
 
-## Known incompatibilities
+On 1.20.1+, a new mod has been developed called [Sinytra Connector](https://modrinth.com/mod/connector). This mod implements many necessary hooks & patches to Forge to allow it to load Fabric mods. Connector's reliability has improved significantly in recent times, but it is still not perfect, and it cannot completely hide the fact that Fabric & Forge are different mod platforms.
+
+Embeddium's goal is to provide the most reliable and performant rendering experience possible on Forge, and so it makes necessary changes to improve support for Forge's rendering systems. For that reason, **you will likely experience issues (even if very minor)** when using Fabric mods with Embeddium via Connector, and this combination is not officially supported.
+
+That being said, [Lazurite](https://modrinth.com/mod/lazurite) has been created by the Connector developer to implement Fabric API support back into Embeddium, and with that installed I expect many Fabric mods will "just work", especially if they are not too invasive.
+
+Here is an incomplete list of Fabric mods that are not compatible with Embeddium.
+* Replay Mod
+* Immersive Portals
+
+## Other known incompatibilities
 
 * Chunk Animator - patches the vanilla renderer to achieve the effect; a dedicated version of the mod would need to be made for Embeddium.
 * [1.20.1] Valkyrien Skies
