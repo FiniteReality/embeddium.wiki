@@ -1,6 +1,6 @@
 ## 0.2.7
 
-* 1.16-1.19 - improve robustness of world rendering
+* 1.16-1.19 - remove pooling of chunk objects, as it provided no benefit to performance while introducing opportunities for crashes with buggy mods
 * All versions - work around mods with buggy block entity renderers by refusing to render "removed" block entities
 * All versions - fix chunks being frustum culled (i.e. based on FOV) too aggressively. This fix comes from Sodium's development branch, and will most likely appear in Sodium 0.5.4 on Fabric.
 * 1.18-1.20 - fix vignette option not working on some versions
