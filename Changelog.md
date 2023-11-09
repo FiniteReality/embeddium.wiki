@@ -1,3 +1,9 @@
+## 0.2.8
+
+* 1.20 - fix items not being colored correctly (fixes Tetra tools being uncolored)
+* 1.20 - fix custom color resolvers on vanilla blocks not being used
+* 1.20 - fix rare bug where placing blocks did not update the chunk visually
+
 ## 0.2.7
 
 * 1.16-1.19 - remove pooling of chunk objects, as it provided no benefit to performance while introducing opportunities for crashes with buggy mods
