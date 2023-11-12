@@ -1,3 +1,12 @@
+## 0.2.9
+
+* 1.16 - fix excessive stuttering with some block setups/after prolonged gameplay ([CaffeineMC/sodium-fabric#740](https://github.com/CaffeineMC/sodium-fabric/issues/740))
+* 1.16-1.19 - fix ghost block entities remaining in the world sometimes when mods reload the renderer
+* 1.18 - fix crash due to null BlockStates
+* 1.18-1.19 - fix "Loading terrain" screen not going away for a long time when facing certain directions in the world (backport from future Sodium 0.5.4 update)
+* 1.18-1.19 - fix another edge case where chunk regions are ordered incorrectly, causing water to disappear behind stained glass (backport from future Sodium 0.5.4 update)
+* 1.18-1.19 - work around translucency sorting crash
+
 ## 0.2.8
 
 * 1.20 - fix items not being colored correctly (fixes Tetra tools being uncolored)
