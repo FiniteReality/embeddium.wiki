@@ -1,3 +1,16 @@
+## 0.2.10
+
+* 1.16 - remove unsafe biome workaround Rubidium added for Cave Biome API (this may cause blocks to be colored incorrectly after updating, in which case you should remove Cave Biome API)
+* All versions - fix block entities disappearing briefly when being deleted & recreated
+* All versions - fix remaining causes of `ArrayIndexOutOfBoundsException` exceptions that can occur when modded block renderers access blocks that are far away
+* All versions - fix blocks that are marked as air but also have a block entity renderer being invisible
+* All versions - refactor Forge light pipeline integration to avoid licensing concerns
+* 1.18-1.19 - fix `Reclaimed XXX bytes from unknown location` error spam
+* 1.18+ - create `ChunkMeshEvent` and refactor Immersive Engineering integration to use it
+* 1.19-1.20 - fix smooth lighting breaking on models that disable ambient occlusion on some, but not all quads
+* 1.19-1.20 - work around z-fighting with models that disable AO on a quad layered on top of another
+* 1.20 - *possibly* fix block placements not updating the chunk visually
+
 ## 0.2.9
 
 * 1.16 - fix excessive stuttering with some block setups/after prolonged gameplay ([CaffeineMC/sodium-fabric#740](https://github.com/CaffeineMC/sodium-fabric/issues/740))
