@@ -1,3 +1,7 @@
+## 0.2.11
+
+* 1.18 & 1.19 - fix every chunk looking like a plains biome visually
+
 ## 0.2.10
 
 * 1.16 - remove unsafe biome workaround Rubidium added for Cave Biome API (this may cause blocks to be colored incorrectly after updating, in which case you should remove Cave Biome API)
