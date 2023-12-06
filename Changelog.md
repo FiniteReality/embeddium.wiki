@@ -1,3 +1,19 @@
+## 0.2.12
+
+**If you are playing on 1.19.2 or older, it is highly recommended to update to this version for improved game stability.**
+
+* All versions - fix animated texture optimizations causing animated textures to be out of sync
+* All versions - if you are a mod developer, Embeddium is now published on Maven ([more info here](https://github.com/embeddedt/embeddium/wiki/For-Developers))
+* All versions - removed more uses of the name 'Rubidium', such as in the mixins.json file
+* 1.16 - fixed chunks not redrawing in some edge cases, like changing render distance with hotkeys or changing fog levels 
+* 1.16-1.19 - fix a Sodium 0.4 and older bug that caused memory corruption when complex particles are on screen. This bug does not affect gameplay most of the time, but it can cause the game to randomly crash with an EXCEPTION_ACCESS_VIOLATION.
+* 1.16-1.19 - remove the old workaround for the aforementioned bug, which did not actually fix the issue, but instead caused lag spikes. These lag spikes were worsened by a change in 0.2.10, and should now be fixed.
+* 1.18+ - fix a Sodium bug that caused interpolated textures to be broken
+* 1.19+ - fix custom entity outlines & retrieval of `ModelDataManager` inside block models not working correctly (thanks XFactHD for noticing these parity issues)
+* 1.20-1.20.2 - fix "Loading terrain" screen not going away for a long time when facing certain directions in the world
+* 1.20-1.20.2 - fix another edge case where chunk regions are ordered incorrectly, causing water to disappear behind stained glass
+* 1.20.3 - updated to Sodium 0.5.4
+
 ## 0.2.11
 
 * 1.18 & 1.19 - fix every chunk looking like a plains biome visually
