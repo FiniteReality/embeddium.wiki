@@ -12,7 +12,7 @@
 * 1.19+ - fix custom entity outlines & retrieval of `ModelDataManager` inside block models not working correctly (thanks XFactHD for noticing these parity issues)
 * 1.20-1.20.2 - fix "Loading terrain" screen not going away for a long time when facing certain directions in the world
 * 1.20-1.20.2 - fix another edge case where chunk regions are ordered incorrectly, causing water to disappear behind stained glass
-* 1.20.3 - updated to Sodium 0.5.4
+<!-- * 1.20.3 - updated to Sodium 0.5.4 -->
 
 ## 0.2.11
 
