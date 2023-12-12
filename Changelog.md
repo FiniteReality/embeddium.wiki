@@ -1,3 +1,16 @@
+## 0.2.13
+
+This release should improve allocation rate noticeably on 1.18 and newer.
+
+* 1.16 - fix bounds checks added in 0.2.10 causing weird water color at the edges of chunks (visual issue only)
+* 1.18 - optimize allocation rate of `FluidRenderer`
+* 1.18 - avoid unnecessary allocations when cloning block data
+* 1.18+ - fix the `VertexConsumer` provided by `ChunkMeshEvent` remembering vertex data from previous calls (thanks lukebemish for noticing)
+* 1.19 - use vanilla's `LocalRandom` instead of Xoroshiro to avoid allocation on every `setSeed` call
+* 1.19+ - apply Sodium's multipart/weighted model optimizations to `getRenderTypes`, not just `getQuads`
+* 1.20+ - fix core shader warning appearing for core shaders added by mods
+* 1.20+ - fix block entity shadows disappearing if they are off-screen when using Oculus
+
 ## 0.2.12
 
 **If you are playing on 1.19.2 or older, it is highly recommended to update to this version for improved game stability.**
