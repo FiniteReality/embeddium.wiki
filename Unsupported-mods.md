@@ -6,7 +6,7 @@ The mods in this category unsafely access the client world on a background threa
 
 Known symptoms include: entities/blocks disappearing, `ConcurrentModificationException` crashes at random times.
 
-There is nothing Embeddium can do on its end to address these problems. They will need to be addressed in the mods themselves.
+There is nothing Embeddium can reasonably do from its end to address these problems. They should be fixed by the mods' authors.
 
 * Sound Physics (Remastered) - see https://github.com/embeddedt/embeddium/issues/97 for an example, and https://github.com/henkelmax/sound-physics-remastered/issues/172 for a technical explanation
 * Entity Culling - essentially the same underlying issue as Sound Physics, despite being a different mod
