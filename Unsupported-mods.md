@@ -12,4 +12,4 @@ See https://github.com/embeddedt/embeddium/issues/97 for an example, and https:/
 
 ## Chunk Sending when installed with Krypton/Pluto
 
-If both mods are installed, their optimizations conflict, causing strange behavior such as blocks not updating correctly when interacting with chunks. Remove one of the mods.
+If both Chunk Sending and a Krypton port are installed, their optimizations conflict, causing strange behavior such as blocks not updating correctly when interacting with chunks. Remove one of the mods.
