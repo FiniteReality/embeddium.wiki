@@ -1,3 +1,7 @@
+## 0.2.15
+
+This is a hotfix release to fix Create/Flywheel blocks not rendering if the Flywheel backend is disabled (e.g. when running shaders), and to fix a launch crash on 1.20.4.
+
 ## 0.2.14
 
 This release incorporates numerous performance improvements & bugfixes, particularly on older Minecraft versions. 1.16.5 users in particular should see vastly improved chunk meshing speeds, especially when the mod is configured to use many update threads. Merry Christmas!
