@@ -1,3 +1,24 @@
+## 0.2.14
+
+This release incorporates numerous performance improvements & bugfixes, particularly on older Minecraft versions. 1.16.5 users in particular should see vastly improved chunk meshing speeds, especially when the mod is configured to use many update threads. Merry Christmas!
+
+**Older Oculus versions for 1.16 & 1.20 will not work with this update when shaders are enabled. You will need to wait for a new Oculus update to be released.**
+
+* 1.16 - correctly catch chunk building errors and crash the game, rather than continuing to run with missing chunks
+* 1.16 - fix region sorting order being calculated incorrectly (fixes translucent blocks disappearing from a few angles)
+* 1.16 - reduce work on meshing threads for chunk passes that don't render any data
+* 1.16-1.18 - cache render layers for each block state to eliminate Forge's thread bottleneck in `RenderLayers.canRenderInLayer()`
+* 1.16-1.19 - improve item rendering performance slightly
+* All versions - remove unneeded Forge patch to adjust texture offsets, this caused weird seams on some blocks
+* All versions - prevent crash when other mods incorrectly register color handlers on the wrong thread
+* All versions - make Forge model data retrieval slightly faster, reduce overhead if chunk contains no custom model data
+* All versions - improve efficiency of fluid texture retrieval
+* 1.18+ - fix some theoretical issues with interaction between translucency sorts & chunk rebuilds
+* 1.19 - ensure frogspawn renders properly on top of water
+* 1.20+ - fix config loading being done twice
+* 1.20+ - fix translucency sorting causing chunks to not rebuild sometimes
+* 1.20+ - improve precision of texture coordinates when the Compact Vertex Format is enabled (should help alleviate misaligned textures)
+
 ## 0.2.13
 
 This release should improve allocation rate noticeably on 1.18 and newer.
