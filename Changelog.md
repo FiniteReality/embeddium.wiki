@@ -1,3 +1,7 @@
+## 0.2.16
+
+This is a second hotfix release to fix CodeChickenLib-powered blocks being invisible.
+
 ## 0.2.15
 
 This is a hotfix release to fix Create/Flywheel blocks not rendering if the Flywheel backend is disabled (e.g. when running shaders), and to fix a launch crash on 1.20.4.
