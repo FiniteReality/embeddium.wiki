@@ -6,7 +6,7 @@ This is a hotfix release to fix Create/Flywheel blocks not rendering if the Flyw
 
 This release incorporates numerous performance improvements & bugfixes, particularly on older Minecraft versions. 1.16.5 users in particular should see vastly improved chunk meshing speeds, especially when the mod is configured to use many update threads. Merry Christmas!
 
-**Older Oculus versions for 1.16 & 1.20 will not work properly with this update. You will need to wait for a new Oculus update to be released.**
+**Oculus note for 1.16/1.20: You must use Oculus 1.4.7 or later on 1.16. On 1.20, you will need to wait for a new Oculus update to be released.**
 
 * 1.16 - correctly catch chunk building errors and crash the game, rather than continuing to run with missing chunks
 * 1.16 - fix region sorting order being calculated incorrectly (fixes translucent blocks disappearing from a few angles)
