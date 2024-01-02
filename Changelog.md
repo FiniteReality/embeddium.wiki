@@ -1,3 +1,8 @@
+## 0.2.17
+
+* 1.16 - fix blocks having the wrong render layer in some cases (should only happen if a mod using registry replacement is installed, such as Apotheosis)
+* 1.16-1.18 - microoptimization for fluid texture lookups
+
 ## 0.2.16
 
 This is a second hotfix release to fix CodeChickenLib-powered blocks being invisible.
