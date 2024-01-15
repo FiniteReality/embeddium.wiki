@@ -1,3 +1,13 @@
+## 0.2.18
+
+* All versions - blend colors from vertex data and color provider, rather than using one or the other (fixes Supplementaries colored blackboards)
+* All versions - add a few more hooks for tracking of animated textures
+* 1.16-1.20 - optimize model data retrieval a tiny bit more
+* 1.18-1.19 - fix GL_INVALID_OPERATION message being printed when exiting worlds, also fixes a rare issue where the game wouldn't close properly
+* 1.18-1.19 - fix Embeddium using excessive amounts of memory after chunk rebuilds complete
+* 1.20 - add `#embeddium:is_vanilla_rendered_fluid` tag, fluids with this tag will use vanilla's fluid renderer instead of Embeddium's. Only supported on 1.20.1, nothing newer
+* 1.20.4 - update to NeoForge 20.4.108-beta
+
 ## 0.2.17
 
 * 1.16 - fix blocks having the wrong render layer in some cases (should only happen if a mod using registry replacement is installed, such as Apotheosis)
