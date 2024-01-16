@@ -1,3 +1,7 @@
+## 0.2.19
+
+* 1.20.4 - hotfix for crash when a mod uses NeoForge's fluid rendering API
+
 ## 0.2.18
 
 * All versions - blend colors from vertex data and color provider, rather than using one or the other (fixes Supplementaries colored blackboards)
