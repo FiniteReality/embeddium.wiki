@@ -4,7 +4,7 @@ The following performance/cosmetic mods use unsafe logic that tends to cause ren
 
 The mods in this category unsafely access the client world on a background thread. This causes extremely subtle issues which Embeddium cannot do anything about. There will likely be other problems encountered even if Embeddium is removed.
 
-Known symptoms include: entities/blocks disappearing, `ConcurrentModificationException` crashes at random times.
+Known symptoms include: entities/blocks disappearing, `ConcurrentModificationException` crashes at random times, occasional lag spikes especially when around blocks or entities playing sounds.
 
 There is nothing Embeddium can reasonably do from its end to address these problems. They should be fixed by the mods' authors.
 
