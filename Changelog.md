@@ -5,7 +5,7 @@
 * 1.16 - fix an issue where crash reports contained less context than they should have
 * 1.16-1.18 - various internal cleanups and small optimizations
 * 1.19+ - add support for fast clouds again
-* 1.20+ - update for parity with Sodium 0.5.7 ([changelog](https://modrinth.com/mod/sodium/version/mc1.20.3-0.5.6)). **This breaks some addons, like on Fabric. Please wait patiently for them to be updated and test without addons before reporting crashes to our issue tracker.**
+* 1.20+ - update for near-parity with Sodium 0.5.7 ([changelog](https://modrinth.com/mod/sodium/version/mc1.20.3-0.5.6)). **This breaks some addons, like on Fabric. Please wait patiently for them to be updated and test without addons before reporting crashes to our issue tracker.**
 
 ## 0.2.19
 
