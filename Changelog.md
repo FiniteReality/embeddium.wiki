@@ -1,3 +1,12 @@
+## 0.3.0
+
+* All versions - migrate from Yarn to official mappings. This has no effect on players, but simplifies development of the mod, particularly on NeoForge 20.4+. It should also make the codebase a bit more familiar to browse for other Forge modders. It's anticipated that Sodium will follow suit in a future release.
+* 1.16-1.19 - backport biome handling from Sodium 0.5, this improves performance a bit and, on 1.16, enables 3D biome mods to work correctly (thanks [@Lymia](https://github.com/Lymia) for contributing the 1.16 backport)
+* 1.16 - fix an issue where crash reports contained less context than they should have
+* 1.16-1.18 - various internal cleanups and small optimizations
+* 1.19+ - add support for fast clouds again
+* 1.20+ - update for parity with Sodium 0.5.7 ([changelog](https://modrinth.com/mod/sodium/version/mc1.20.3-0.5.6)). **This breaks some addons, like on Fabric. Please wait patiently for them to be updated and test without addons before reporting crashes to our issue tracker.**
+
 ## 0.2.19
 
 * 1.20.4 - hotfix for crash when a mod uses NeoForge's fluid rendering API
