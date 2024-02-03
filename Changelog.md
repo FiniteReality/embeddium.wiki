@@ -2,8 +2,8 @@
 
 Older Oculus releases will not work with this version; you must use Oculus 1.6.15 or newer.
 
+* 1.20.1 - port entity rendering optimization that was missed from an earlier Sodium release. **This might break Entity Model Features or Entity Texture Features.**
 * 1.20+ - apply patches from Sodium 0.5.8
-* 1.20+ - port entity rendering optimization that was missed from an earlier Sodium release. **This might break Entity Model Features or Entity Texture Features.**
 
 ## 0.3.0
 
