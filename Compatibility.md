@@ -16,6 +16,7 @@ Here is an incomplete list of Fabric mods that are not compatible with Embeddium
 
 ## Other known incompatibilities
 
+* Better Chunk Loading - there are isolated reports of this mod causing chunks to randomly not load or stop rendering when Embeddium is present
 * [1.16.5] CaveBiomeAPI - use [SimpleCaveBiomes](https://legacy.curseforge.com/minecraft/mc-mods/simplecavebiomes) instead, it is a drop-in replacement, and implemented with far fewer hacks
 * Chunk Animator - patches the vanilla renderer to achieve the effect; a dedicated version of the mod would need to be made for Embeddium.
 * [1.20.1] Valkyrien Skies
