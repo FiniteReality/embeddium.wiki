@@ -1,6 +1,6 @@
 ## 0.3.2
 
-This release requires a small Oculus update; they have already made the change on GitHub and I anticipate a release will follow shortly.
+On 1.20 only, this release requires a small Oculus update; they have already made the change on GitHub and I anticipate a release will follow shortly.
 
 * 1.16 - fix an issue which could cause crashes when translucency sorting is enabled
 * 1.18 - fix Draconic Evolution reactors not rendering
