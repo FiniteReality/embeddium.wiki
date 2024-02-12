@@ -1,3 +1,15 @@
+## 0.3.2
+
+This release requires a small Oculus update; they have already made the change on GitHub and I anticipate a release will follow shortly.
+
+* 1.16 - fix an issue which could cause crashes when translucency sorting is enabled
+* 1.18 - fix Draconic Evolution reactors not rendering
+* 1.18-1.19 - fix an issue where chunks might refuse to load visually
+* 1.18-1.19 - remove unnecessary biome data copying that was forgotten in 0.3.0
+* 1.20.1 - improve immediate-mode rendering performance (non-terrain) by applying a general optimization (this is derived from the Sodium 0.5.4 approach and https://github.com/CaffeineMC/sodium-fabric/pull/2241)
+<!-- * 1.20.1 - initial release on Fabric, should have feature parity with Forge version -->
+* 1.20+ - changes for improved binary compatibility with Sodium
+
 ## 0.3.1
 
 Older Oculus releases will not work with this version; you must use Oculus 1.6.15 or newer.
