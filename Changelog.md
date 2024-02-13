@@ -1,3 +1,10 @@
+## 0.3.3
+
+Hotfix to fix some crashes caused by 0.3.2. The rest of the changes in 0.3.2 still apply.
+
+* 1.16-1.19 - fix crash with mods using custom wood types/signs
+* All versions - fix crash when there is a loading error caused by a missing dependency
+
 ## 0.3.2
 
 On 1.20 only, this release requires a small Oculus update; they have already made the change on GitHub and I anticipate a release will follow shortly.
