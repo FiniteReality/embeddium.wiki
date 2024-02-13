@@ -4,6 +4,7 @@ Hotfix to fix some crashes caused by 0.3.2. The rest of the changes in 0.3.2 sti
 
 * 1.16-1.19 - fix crash with mods using custom wood types/signs
 * All versions - fix crash when there is a loading error caused by a missing dependency
+* All versions - fix potential instability caused by mixin loader not releasing resources
 
 ## 0.3.2
 
