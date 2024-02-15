@@ -1,6 +1,7 @@
 ## 0.3.4
 
-Fixes a crash when custom `VertexConsumer` implementations are used by mods.
+* 1.20.1 - fix a crash when custom `VertexConsumer` implementations are used by mods
+* 1.20.1 - reduce off-heap memory usage
 
 ## 0.3.3
 
