@@ -1,3 +1,7 @@
+## 0.3.4
+
+Fixes a crash when custom `VertexConsumer` implementations are used by mods.
+
 ## 0.3.3
 
 Hotfix to fix some crashes caused by 0.3.2. The rest of the changes in 0.3.2 still apply.
