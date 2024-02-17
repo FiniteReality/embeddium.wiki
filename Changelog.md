@@ -2,6 +2,7 @@
 
 * 1.20.1 - fix a crash when custom `VertexConsumer` implementations are used by mods
 * 1.20.1 - reduce off-heap memory usage
+* 1.20.4 - ported to Fabric (thanks Nolij)
 
 ## 0.3.3
 
