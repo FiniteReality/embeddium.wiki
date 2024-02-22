@@ -1,7 +1,7 @@
 ## 0.3.5 (not yet released)
 
 * All versions - show less info in F3 if reduced debug info is on
-* 1.16-1.19 - enable Sodium's F3 optimizations that were never ported to Forge (should increase FPS with F3 open compared to previous release)
+* 1.16-1.19 - enable Sodium's F3 optimizations that were never ported to Forge (rendering the F3 screen is now more efficient)
 * 1.16-1.19 - improve handling of empty chunk sections, they will no longer count towards the task budget for each frame, which should speed up world loading (Sodium 0.5 backport)
 * 1.18+ - increase number of render tasks background threads can work on per frame, this should speed up world loading
 * 1.18+ - provide a bit more debug information when a block is not registered on the client (caused by mismatched mods/configs)
