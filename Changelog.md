@@ -1,4 +1,4 @@
-## 0.3.5 (not yet released)
+## 0.3.5 (upcoming)
 
 * All versions - show less info in F3 if reduced debug info is on
 * 1.16-1.19 - enable Sodium's F3 optimizations that were never ported to Forge (rendering the F3 screen is now more efficient)
