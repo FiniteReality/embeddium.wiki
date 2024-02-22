@@ -1,3 +1,14 @@
+## 0.3.5 (not yet released)
+
+* All versions - show less info in F3 if reduced debug info is on
+* 1.16-1.19 - enable Sodium's F3 optimizations that were never ported to Forge (should increase FPS with F3 open)
+* 1.16-1.19 - improve handling of empty chunk sections, they will no longer count towards the task budget for each frame, which should speed up world loading (Sodium 0.5 backport)
+* 1.18+ - increase number of render tasks background threads can work on per frame, this should speed up world loading
+* 1.18+ - provide a bit more debug information when a block is not registered on the client (caused by mismatched mods/configs)
+* 1.18+ - Compact Vertex Format can now be enabled if Oculus is installed but a shader pack is not being used
+* 1.20+ - fix ARGB->ABGR color conversion (fixes Supplementaries bubble blocks being invisible)
+* 1.20+ - transparent pixels of textures are no longer changed on leaves or if mipmaps are off. Vanilla leaf textures now work again.
+
 ## 0.3.4
 
 * 1.20.1 - fix a crash when custom `VertexConsumer` implementations are used by mods
