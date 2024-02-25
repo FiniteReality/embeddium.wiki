@@ -1,4 +1,12 @@
-## 0.3.5 (upcoming)
+## 0.3.6
+
+* 1.20+ - allow setting the biome blend radius to zero again
+* 1.20+ - fix [crash with certain resource packs](https://github.com/CaffeineMC/sodium-fabric/issues/2358) (fix ported from Sodium's dev branch)
+* 1.20+ - fix duplicate vertex data writes not being ignored (this caused the Cave Compendium from Alex's Caves to render incorrectly)
+* 1.20+ - optimize Forge's handling of vanilla multipart models (e.g. fences) to reduce overhead during chunk meshing
+* 1.20.1 - improve efficiency of empty Forge model data
+
+## 0.3.5
 
 * All versions - show less info in F3 if reduced debug info is on
 * 1.16-1.19 - enable Sodium's F3 optimizations that were never ported to Forge (rendering the F3 screen is now more efficient)
