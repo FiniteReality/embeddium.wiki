@@ -10,9 +10,7 @@ Embeddium's goal is to provide the most reliable and performant rendering experi
 
 That being said, [Lazurite](https://modrinth.com/mod/lazurite) has been created by the Connector developer to implement Fabric API support back into Embeddium, and with that installed I expect many Fabric mods will "just work", especially if they are not too invasive.
 
-Here is an incomplete list of Fabric mods that are not compatible with Embeddium.
-* Replay Mod
-* Immersive Portals
+You may need to create a mod alias & dependency override for mods that depend on Sodium to work correctly with Embeddium installed - ask in Connector's support channels if you need help with this.
 
 ## Other known incompatibilities
 
