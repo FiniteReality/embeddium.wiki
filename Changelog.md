@@ -1,3 +1,8 @@
+## 0.3.7
+
+* 1.20+ - fix potential issue with normal calculations when delegating to vanilla-like block renderers
+* 1.20+ - fix biome color optimization breaking some mods that try to modify grass color
+
 ## 0.3.6
 
 * 1.20+ - allow setting the biome blend radius to zero again
