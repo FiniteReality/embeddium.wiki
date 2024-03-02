@@ -1,3 +1,7 @@
+## 0.3.8
+
+Hotfix for a crash on NeoForge 20.4 when running with new enough beta builds of Immersive Engineering (not publicly available).
+
 ## 0.3.7
 
 * 1.20+ - fix potential issue with normal calculations when delegating to vanilla-like block renderers
