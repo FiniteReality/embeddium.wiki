@@ -1,8 +1,14 @@
+## 0.3.9 (upcoming)
+
+* 1.18+ - apply some general optimizations to the render pipeline which should reduce allocation rate a bit
+* All versions - prevent crash with excessive biome blend radii (values above 7 are now ignored)
+* 1.20+ (Fabric) - detect bendy-lib and disable incompatible optimization like on Forge
+* 1.16-1.19 - backport relevant changes from 0.3.6 & 0.3.7
+* 1.18-1.19 - allow Fabulous mode to be selected again (not recommended)
+
 ## 0.3.8
 
 * 1.20.4 - hotfix for a crash on NeoForge when running with new enough beta builds of Immersive Engineering (not publicly available).
-* 1.16-1.19 - backport relevant changes from 0.3.6 & 0.3.7
-* 1.18-1.19 - allow Fabulous mode to be selected again (not recommended)
 
 ## 0.3.7
 
