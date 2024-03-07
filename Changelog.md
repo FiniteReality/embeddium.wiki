@@ -1,6 +1,8 @@
 ## 0.3.8
 
-Hotfix for a crash on NeoForge 20.4 when running with new enough beta builds of Immersive Engineering (not publicly available).
+* 1.20.4 - hotfix for a crash on NeoForge when running with new enough beta builds of Immersive Engineering (not publicly available).
+* 1.16-1.19 - backport relevant changes from 0.3.6 & 0.3.7
+* 1.18-1.19 - allow Fabulous mode to be selected again (not recommended)
 
 ## 0.3.7
 
