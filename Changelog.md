@@ -3,6 +3,7 @@
 * 1.18+ - apply some general optimizations to the render pipeline which should reduce allocation rate a bit
 * All versions - prevent crash with excessive biome blend radii (values above 7 are now ignored)
 * 1.20+ (Fabric) - detect bendy-lib and disable incompatible optimization like on Forge
+* 1.20+ (Fabric) - adjust fluid renderer implementation a bit so mods with Sodium mixins still work (e.g. Wilder Wild)
 * 1.20+ - silence warning about incompatible vertex consumers
 * 1.16-1.19 - backport relevant changes from 0.3.6 & 0.3.7
 * 1.18-1.19 - allow Fabulous mode to be selected again (not recommended)
