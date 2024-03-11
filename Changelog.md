@@ -1,3 +1,7 @@
+## 0.3.10
+
+* 1.16 & 1.18 - adjust code structure in a mixin so FerriteCore still works
+
 ## 0.3.9
 
 * 1.18+ - apply some general optimizations to the render pipeline which should reduce allocation rate a bit
