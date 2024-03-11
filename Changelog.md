@@ -1,4 +1,4 @@
-## 0.3.9 (upcoming)
+## 0.3.9
 
 * 1.18+ - apply some general optimizations to the render pipeline which should reduce allocation rate a bit
 * All versions - prevent crash with excessive biome blend radii (values above 7 are now ignored)
