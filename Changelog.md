@@ -1,3 +1,11 @@
+## 0.3.11
+
+* 1.20+ - fix some modded content rendering incorrectly in Fabulous
+* 1.20+ - fix client world block ticking being allocation-heavy
+* 1.20+ - add another method of detecting textures being rendered for animation triggering
+* 1.20+ - reduce allocation rate of some render paths even further
+* 1.20.1 - add API to allow block models to force-enable ambient occlusion
+
 ## 0.3.10
 
 * 1.16 & 1.18 - adjust code structure in a mixin so FerriteCore still works
