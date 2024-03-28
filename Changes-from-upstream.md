@@ -1,3 +1,5 @@
+**This list is out of date (it has not been updated since February 2024). It was published back when plans were in progress to merge Embeddium's Forge patches into Sodium, and should not be used to make comparisons between the mods. It remains here for archival purposes only.**
+
 * Apply packed normals, lights & colors from baked quad vertex data
 * Read Forge `ModelData` map from the world when creating chunk meshing tasks 
 * Call Forge overloads of various `BakedModel` and `BlockState` methods (e.g. `IForgeBlockState#getLightEmission`, `IForgeBakedModel#getRenderLayers`, `IForgeBakedModel#getQuads`)
