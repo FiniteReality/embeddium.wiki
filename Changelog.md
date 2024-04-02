@@ -3,6 +3,7 @@
 * All versions - fix block entities sometimes being invisible with Valkyrien Skies installed
 * All versions - modify JSON models at launch time to reduce likelihood of z-fighting when Compact Vertex Format is on (this fixes some resource packs like Vanilla Tweaks connected textures)
 * 1.16 - add German translation
+* 1.16 - fix biome color rendering behaving like 1.18 rather than 1.16
 * 1.18+ - fix regression from 0.3.11 that caused barrier blocks/light blocks to render incorrectly
 * 1.19+ - optimize chunk render type set merging on Forge
 * 1.20+ - small optimization to rendering of weighted models (may be backported in the future)
