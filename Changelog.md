@@ -11,6 +11,7 @@ Fabric-only hotfix for some block render layers being skipped when rendering FRA
 * 1.18+ - fix regression from 0.3.11 that caused barrier blocks/light blocks to render incorrectly
 * 1.19+ - optimize chunk render type set merging on Forge
 * 1.20+ - small optimization to rendering of weighted models (may be backported in the future)
+* 1.20+ - optimize FRAPI render path slightly
 
 ## 0.3.11
 
