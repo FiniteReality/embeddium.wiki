@@ -17,12 +17,12 @@ You may need to create a mod alias & dependency override for mods that depend on
 * Better Chunk Loading - there are isolated reports of this mod causing chunks to randomly not load or stop rendering when Embeddium is present
 * [1.16.5] CaveBiomeAPI - use [SimpleCaveBiomes](https://legacy.curseforge.com/minecraft/mc-mods/simplecavebiomes) instead, it is a drop-in replacement, and implemented with far fewer hacks
 * Chunk Animator - patches the vanilla renderer to achieve the effect; a dedicated version of the mod would need to be made for Embeddium.
-* [1.20.1] Valkyrien Skies
 * Rubidium addons - ensure you are using the latest version of any addons.
 * [1.18.2/1.19.2] Effective - it relies on a mixin into vanilla chunk rendering to know when to display particles. Fixes have already been [provided](https://github.com/bottomtextdanny/Effective-Forge-/pulls) to the mod, but it has not received an update since October 2022.
 * [1.20.1] Physics Mod - interacts with Sodium code directly, and therefore broke when Embeddium upgraded to Sodium 0.5.2.
 
 ## Former incompatibilities
 
+* [1.20.1] Valkyrien Skies versions before 2.3.0-beta5, as the mod depended on Sodium 0.4 for Sodium compatibility, and Embeddium is based off of Sodium 0.5
 * [1.20.1] Snow Real Magic versions before 9.0.2, as the mod uses mixins into Sodium internals, which will break with updates.
 * [1.20.1] Some Create blocks didn't render by default with Rubidium/Embeddium; updating to Create 0.5.1e or newer should resolve this. If you cannot update for some reason, use the workaround [here](https://github.com/embeddedt/embeddium/issues/14) at the cost of degraded performance.
