@@ -1,3 +1,7 @@
+## 0.3.13
+
+Fabric-only hotfix for some block render layers being skipped when rendering FRAPI models.
+
 ## 0.3.12
 
 * All versions - fix block entities sometimes being invisible with Valkyrien Skies installed
