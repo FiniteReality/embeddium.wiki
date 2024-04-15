@@ -1,3 +1,15 @@
+## 0.3.14
+
+* All versions - fix fluids not being drawn in some cases on modded waterlogged blocks
+* 1.18+ - adjust ClientLevel mixin to fix some mod compat issues
+* 1.19-1.20 - backport ModelData optimization from NeoForge 20.4
+* 1.20+ - fix shader attributes having an extra unnecessary offset (thanks thejudge156)
+* 1.20+ - don't show donation prompt with Controllable installed. This is a workaround to prevent softlocks until we rewrite the config screen. The prompt should be shown as soon as the instance is launched without Controllable.
+* 1.20+ - fix many cases of the world disappearing when the camera moves into an unloaded chunk. Note: it may still disappear at some angles, but in general the fix works and the behavior should be similar to that of Sodium 0.4.10, which has a similar problem.
+* 1.20+ - fix excessive GPU memory allocation with modded models that output a large amount of vertex data
+* 1.20+ - fix chunks not drawing at all if they contain too much vertex data
+* 1.20+ - automatically disable Embeddium's translucency sorting if the Nvidium renderer is detected to be active
+
 ## 0.3.13
 
 Fabric-only hotfix for some block render layers being skipped when rendering FRAPI models.
