@@ -1,3 +1,7 @@
+## 0.3.15
+
+Fabric 1.20.5-only hotfix to restore binary compatibility with the official Sodium 0.5.8 release for that version. This fixes Iris support.
+
 ## 0.3.14
 
 * All versions - fix fluids not being drawn in some cases on modded waterlogged blocks
