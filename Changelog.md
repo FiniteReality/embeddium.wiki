@@ -1,3 +1,7 @@
+## 0.3.17
+
+This release fixes a regression from 0.3.16 that may cause a crash with some mods.
+
 ## 0.3.16
 
 The main changes in this release are our new config screen and improved performance when using the experimental Forge light pipeline.
