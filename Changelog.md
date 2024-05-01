@@ -1,3 +1,19 @@
+## 0.3.16
+
+The main changes in this release are our new config screen and improved performance when using the experimental Forge light pipeline.
+
+Note: This release replaces TexTrue's Embeddium Options (on Forge) and Reese's Sodium Options (on Fabric). The game will not launch with either of these installed, to avoid unexpected compatibility issues.
+
+* 1.20+ - rewrite experimental Forge light pipeline handling, should now be significantly more efficient, speeding up chunk meshing with this option enabled
+* 1.20+ - clean up and speed up retrieving blocks from world snapshot slightly
+* 1.20+ - small microoptimization for multipart models with only one part being rendered
+* 1.20+ - implement new options screen, based on Reese's Sodium Options, but with many improvements and cleanups
+* 1.20+ - add APIs to allow add-ons to display their options on the new screen without mixins
+* 1.20+ - add ability to enable Sodium's Nvidia workaround on Forge by setting `earlyWindowProvider` to `"embeddium"` in `config/fml-client.toml`
+* 1.20.1 - improve F3 overlay performance on Forge by fixing a Forge oversight that caused Mojang's optimizations in 1.20 to not have an effect
+* 1.20.6 - fix some legacy Intel drivers being incorrectly reported as not compatible
+
+
 ## 0.3.15
 
 Fabric 1.20.5-only hotfix to restore binary compatibility with the official Sodium 0.5.8 release for that version. This fixes Iris support.
