@@ -2,6 +2,7 @@
 
 * 1.20+ - minor changes to the option screen APIs in response to modder feedback
 * 1.20.6 - reduce allocation rate when copying chunk sections with lots of block entities
+* 1.20.6 - updated to latest NeoForge
 * 1.20+ - fix crash when viewing option screen in some locales
 * Fabric 1.20+ - adjust another method signature for Sodium 0.5.8 binary compatibility
 * 1.20+ - only apply model z-fighting prevention to models in the `models/block` folder, not any model
