@@ -7,7 +7,8 @@
 * Fabric 1.20+ - adjust another method signature for Sodium 0.5.8 binary compatibility
 * All versions - only apply model z-fighting prevention to models in the `models/block` folder, not any model
 * 1.20+ - use value formatter unconditionally when displaying option values (e.g. brightness slider now shows "Moody" rather than 0 even when hovering)
-* 1.19 - backport Forge light pipeline improvements from 1.20
+* 1.19 - backport Forge light pipeline improvements from 0.3.16 on 1.20
+* 1.16-1.19 - small microoptimization for multipart models with only one part being rendered
 
 ## 0.3.17
 
