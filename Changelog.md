@@ -18,7 +18,7 @@ This release fixes a regression from 0.3.16 that may cause a crash with some mod
 
 The main changes in this release are our new config screen and improved performance when using the experimental Forge light pipeline.
 
-Note: This release replaces TexTrue's Embeddium Options (on Forge) and Reese's Sodium Options (on Fabric). The game will not launch with either of these installed, to avoid unexpected compatibility issues.
+Note: On 1.20+, this release replaces TexTrue's Embeddium Options (on Forge) and Reese's Sodium Options (on Fabric). The game will not launch with either of these installed, to avoid unexpected compatibility issues.
 
 * 1.20+ - rewrite experimental Forge light pipeline handling, should now be significantly more efficient, speeding up chunk meshing with this option enabled
 * 1.20+ - clean up and speed up retrieving blocks from world snapshot slightly
