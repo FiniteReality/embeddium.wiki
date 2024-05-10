@@ -2,6 +2,10 @@ At any given point, we generally provides updates for several versions of Minecr
 
 Since we have limited resources to put towards the project, we prioritize versions that either we use ourselves or are currently most popular in the modding community. If you need something fixed in an EOL version, please open a pull request and if the change is simple enough and low risk, it will likely be merged and released.
 
+Also, while both (Neo)Forge and Fabric are supported, (Neo)Forge is our primary development platform and target when designing optimizations. Changes are ported to Fabric prior to releasing. 
+
+Note: (Neo)Forge refers to Minecraft Forge on 20.1 and older, and NeoForge on 20.1 and newer. We do not currently plan to support the original Forge on newer versions of Minecraft.
+
 | Version  | Support level   |
 | -------- | -------  |
 | 20.1     | Mainline |
