@@ -1,3 +1,19 @@
+## 0.3.19
+
+This release rewrites our translucency sorting implementation for greatly improved performance and reduced memory usage compared to the previous iteration. More details about the rewrite can be found [here](https://github.com/embeddedt/embeddium/pull/293). TS is currently still disabled by default but we intend to change this soon after some more testing. We anticipate this is now fast enough for most players to enable without experiencing any severe performance loss.
+
+Additionally, there are as usual a variety of bugfixes.
+
+* 1.20+ - fix excessive lag spikes introduced on some GPUs, this regression was caused by the buffer overflow/resizing fixes in 0.3.14
+* 1.20+ - rewrite translucency sorting
+* 1.20+ - fix early window workaround not being usable with Connector
+* 1.20+ - remove "Block renderer" info from F3 as it's not very useful anymore
+* 1.20+ - fix chunks not always unloading on the client
+* 1.20+ - fix theoretical issue where particle animations might not have fired for some modded blocks
+* 1.20+ - fix some mods' biome color mixins having no effect with Embeddium installed
+* 1.20+ - fix option screen scroll pane moving in a strange way when clicking options at an edge
+* Fabric 1.20+ - optimize light data retrieval when rendering FRAPI models
+
 ## 0.3.18
 
 * 1.20+ - minor changes to the option screen APIs in response to modder feedback
