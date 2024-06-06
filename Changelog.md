@@ -1,4 +1,16 @@
+## 0.3.20 (upcoming)
+
+* Fabric API integration has been heavily redesigned to be compatible with both the Forgified & regular distributions of Fabric API (as appropriate for each modloader). **Lazurite is no longer needed or supported** as of this release.
+* Fixed Replay Mod not detecting FREX Flawless Frames support in Embeddium (again)
+* Fixed blocks sometimes rendering with incorrect offsets with latest Fabric API version
+* Fix some modded content rendering fully opaque rather than with translucency
+* Fix an issue with lighting on triangular block faces
+* Fix changes to grass/foliage colors in biomes from other mods being ignored
+* Fix various issues with cloud rendering
+
 ## 0.3.19
+
+This was the last release to support 1.16.5, 1.18.2, and 1.19.2.
 
 This release rewrites our translucency sorting implementation for greatly improved performance and reduced memory usage compared to the previous iteration. More details about the rewrite can be found [here](https://github.com/embeddedt/embeddium/pull/293). TS is currently still disabled by default but we intend to change this soon after some more testing. We anticipate this is now fast enough for most players to enable without experiencing any severe performance loss.
 
