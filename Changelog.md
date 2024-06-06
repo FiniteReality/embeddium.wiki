@@ -7,6 +7,7 @@
 * Fix an issue with lighting on triangular block faces
 * Fix changes to grass/foliage colors in biomes from other mods being ignored
 * Fix various issues with cloud rendering
+* Fix FRAPI item model textures sometimes not animating
 
 ## 0.3.19
 
