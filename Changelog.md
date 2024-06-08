@@ -1,4 +1,4 @@
-## 0.3.20 (upcoming)
+## 0.3.20
 
 * Fabric API integration has been heavily redesigned to be compatible with both the Forgified & regular distributions of Fabric API (as appropriate for each modloader). **Lazurite is no longer needed or supported** as of this release.
 * Fixed Replay Mod not detecting FREX Flawless Frames support in Embeddium (again)
