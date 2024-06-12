@@ -11,8 +11,6 @@
 
 ## 0.3.19
 
-This was the last release to support 1.16.5, 1.18.2, and 1.19.2.
-
 This release rewrites our translucency sorting implementation for greatly improved performance and reduced memory usage compared to the previous iteration. More details about the rewrite can be found [here](https://github.com/embeddedt/embeddium/pull/293). TS is currently still disabled by default but we intend to change this soon after some more testing. We anticipate this is now fast enough for most players to enable without experiencing any severe performance loss.
 
 Additionally, there are as usual a variety of bugfixes.
@@ -28,6 +26,8 @@ Additionally, there are as usual a variety of bugfixes.
 * Fabric 1.20+ - optimize light data retrieval when rendering FRAPI models
 
 ## 0.3.18
+
+This was the last release to support 1.16.5, 1.18.2, and 1.19.2.
 
 * 1.20+ - minor changes to the option screen APIs in response to modder feedback
 * 1.20.6 - reduce allocation rate when copying chunk sections with lots of block entities
