@@ -29,7 +29,7 @@ This approach should be considered a last resort, as it is the most likely to in
 
 If there is absolutely no way to solve your use case with a platform or Embeddium API, the final option is to directly patch Embeddium's renderer for your purposes. This was the status quo for many Sodium/Rubidium/Embeddium integrations on Minecraft 1.20.1 and older.
 
-Note: If you choose to go this route, we ask (and in future versions, will verify at runtime) that you make your mod depend on a specific version of Embeddium, and not allow running with any other version. This prevents unnecessary support requests when your mixin inevitably breaks with a future change.
+Note for 1.21+: If you choose to go this route, you will be required to make your mod depend on a specific version of Embeddium, and not allow running with any other version. (You can use an optional dependency rather than a required one, though.) This prevents unnecessary support requests when your mixin inevitably breaks with a future change. Versions of Embeddium prior to 1.21 may show a warning, but will not enforce this restriction.
 
 Obviously, this has the major downside that your mod will require an update to continue working with newer versions of Embeddium. However, it is provided as an escape hatch, and should be of particular value for versions of Minecraft we no longer support.
 
