@@ -2,7 +2,7 @@
 
 * Port to 1.21
 * Enable translucency sorting by default
-* (For modders) Repackage to `org.embeddedt.embeddium`, with public API in `api` subpackage and implementation details in `impl` subpackages. Mods should not interact with anything in the `impl` subpackage directly. If you need access to something in `impl`, please ask, and explain your use case, and I can look into providing an API for it.
+* (For modders) Repackage to `org.embeddedt.embeddium`, with public API in `api` subpackage and implementation details in `impl` subpackage. Mods should not interact with anything in the `impl` subpackage directly. If you need access to something in `impl`, please ask, and explain your use case, and I can look into providing an API for it.
 * Enforce new mixin policy
 
 ## 0.3.20
