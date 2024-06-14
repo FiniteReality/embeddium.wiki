@@ -1,3 +1,10 @@
+## 1.0.0
+
+* Port to 1.21
+* Enable translucency sorting by default
+* (For modders) Repackage to `org.embeddedt.embeddium`, with public API in `api` subpackage and implementation details in `impl` subpackages. Mods should not interact with anything in the `impl` subpackage directly. If you need access to something in `impl`, please ask, and explain your use case, and I can look into providing an API for it.
+* Enforce new mixin policy
+
 ## 0.3.20
 
 * Fabric API integration has been heavily redesigned to be compatible with both the Forgified & regular distributions of Fabric API (as appropriate for each modloader). **Lazurite is no longer needed or supported** as of this release.
