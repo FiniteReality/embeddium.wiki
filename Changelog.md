@@ -7,6 +7,8 @@
 
 ## 1.0.0
 
+Fabric is not supported on 1.21+ for now, due to time constraints. See https://hackmd.io/@embeddedt/r1jMxmUVR for more information.
+
 * Port to 1.21
 * Enable translucency sorting by default
 * (For modders) Repackage to `org.embeddedt.embeddium`, with public API in `api` subpackage and implementation details in `impl` subpackage. Mods should not interact with anything in the `impl` subpackage directly. If you need access to something in `impl`, please ask, and explain your use case, and I can look into providing an API for it.
