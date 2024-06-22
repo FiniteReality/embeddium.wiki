@@ -1,3 +1,9 @@
+## 0.3.21, 1.0.1
+
+* 1.20 - Enable translucency sorting by default
+* Track animated textures even more aggressively during chunk meshing
+* Fix an issue with some modded fluids not being visible
+
 ## 1.0.0
 
 * Port to 1.21
