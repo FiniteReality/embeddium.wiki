@@ -5,6 +5,7 @@
 * Add some optimizations to improve FPS & allocation rate when rendering modern complex entity models like llamas, wardens, etc.
 * Trigger chunk graph update if mods set the internal vanilla flag for triggering a frustum update
 * Indicate in option tooltips what mod added the option, if known
+* 1.21 - fix issue with rendering block outlines
 
 ## 0.3.21, 1.0.1
 
