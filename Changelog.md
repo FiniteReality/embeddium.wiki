@@ -1,3 +1,11 @@
+## 0.3.22, 1.0.2
+
+* Add another workaround to improve frametime stability on some NVIDIA drivers
+* Refactor entity rendering optimization to support mods like bendy-lib and Wings properly (this change will have no effect if Iris/Oculus are installed, which cannot be fixed on my end)
+* Add some optimizations to improve FPS & allocation rate when rendering modern complex entity models like llamas, wardens, etc.
+* Trigger chunk graph update if mods set the internal vanilla flag for triggering a frustum update
+* Indicate in option tooltips what mod added the option, if known
+
 ## 0.3.21, 1.0.1
 
 * 1.20 - Enable translucency sorting by default
