@@ -1,3 +1,9 @@
+## 0.3.23, 1.0.3
+
+* 1.20 - port patch for Draconic Evolution/BrandonsCore tile entity rendering from 1.18
+* add API to allow adjusting render distance checks for chunk section rendering
+* minor refactors & improvements to internal mixin detection (this may break mods that try to circumvent the detection, such mods are not supported as the detection is there for a reason)
+
 ## 0.3.22, 1.0.2
 
 * Add another workaround to improve frametime stability on some NVIDIA drivers
