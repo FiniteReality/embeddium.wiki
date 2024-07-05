@@ -1,3 +1,10 @@
+## 0.3.24, 1.0.4
+
+* add API to control cloud render distance with optimized cloud renderer
+* tweaked internals for Sodium 0.5.11 binary compatibility, enabling Iris 1.7.2 compat
+* fix fluid slopes sometimes rendering incorrectly (ported from Sodium 0.5.11)
+* adjust mixin taint detector code to defeat more bypass attempts
+
 ## 0.3.23, 1.0.3
 
 * 1.20 - port patch for Draconic Evolution/BrandonsCore tile entity rendering from 1.18
