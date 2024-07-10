@@ -1,3 +1,14 @@
+## 0.3.25, 1.0.5
+
+* add ability for option screen entries to dynamically toggle strikethrough
+* make option screen reflect mods extending vanilla render distance option
+* improve reliability of chunk tracking when mods modify chunk cache implementation
+* add event to allow BE rendering to be filtered by other mods (e.g. Flywheel)
+* fix issue with mixin loading on Windows in some development setups
+* fix cycling controls on options screen not looking visually disabled
+* 1.21 - fix crash when no cloud geometry is rendered
+* 1.21 - fix crash when a singleplayer world has no spawn chunks
+
 ## 0.3.24, 1.0.4
 
 * add API to control cloud render distance with optimized cloud renderer
