@@ -8,6 +8,7 @@
 * fix cycling controls on options screen not looking visually disabled
 * 1.21 - fix crash when no cloud geometry is rendered
 * 1.21 - fix crash when a singleplayer world has no spawn chunks
+* 1.21 - fix sprite animations with Forgified Fabric API active
 
 ## 0.3.24, 1.0.4
 
