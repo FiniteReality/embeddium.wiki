@@ -1,3 +1,8 @@
+## 1.0.6
+
+* Add integration with Forge config button
+* Fix crash with CyclopsCore particles
+
 ## 0.3.25, 1.0.5
 
 * add ability for option screen entries to dynamically toggle strikethrough
