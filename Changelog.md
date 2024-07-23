@@ -1,6 +1,6 @@
 ## 0.3.27, 1.0.7
 
-* Add option to use more accurate model shading when the Forge experimental light pipeline is disabled
+* Add option to use more accurate model shading when the Forge experimental light pipeline is disabled. This can improve visual appearance of mods like FramedBlocks without the performance overhead of enabling Forge's pipeline.
 * Improved compatibility with mods that modify Forge water coloring
 * (1.21) Taint detector no longer crashes the game if mixins targeting Embeddium internals are detected
 * Taint detector warning mode now adds a note to crash reports & clearly indicates in the log that support is not provided
