@@ -1,3 +1,7 @@
+## 0.3.28
+
+Hotfix for 1.20.1 to fix crashes if the mod is loaded on a dedicated server. (Note that there is no benefit to having Embeddium installed on your server.)
+
 ## 0.3.27, 1.0.7
 
 * Add option to use more accurate model shading when the Forge experimental light pipeline is disabled. This can improve visual appearance of mods like FramedBlocks without the performance overhead of enabling Forge's pipeline.
