@@ -1,4 +1,4 @@
-The overwhelming majority of mods are regular content mods that do not patch vanilla chunk rendering or access Rubidium/Embeddium internals directly. For the most part, these mods are expected to work out of the box,.
+The overwhelming majority of mods are regular content mods that do not patch vanilla chunk rendering or access Embeddium internals directly. For the most part, these mods are expected to work out of the box,.
 
 There are, however, some mods that require more invasive patches to accomplish their rendering. It is usually not trivial to support these mods from Embeddium's end as it would require custom logic to be added for each mod (which is not maintainable long-term). Often, the issue is relatively easy for the other mod to solve themselves, and I am happy to get in touch with these mod developers to help them fix these issues.
 
