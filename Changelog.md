@@ -1,3 +1,19 @@
+## 0.3.29, 1.0.9
+
+This update includes several bugfixes. (1.0.8 was skipped to keep the version numbers more aligned)
+
+* Allow smooth lighting to be used on any fluid that doesn't emit light, not just water
+* Add a fullscreen resolution slider (if Rubidium/Embeddium Extra is not installed)
+* Fix z-fighting with another combination of layered modded block models (fixes XyCraft's AE2 resource pack)
+* Fix face culling not working as expected with some mods using the Forge API for it
+* Fixed crash caused by mixin conflict with Vivecraft
+* (1.21) Fix crash when opening config screen from NeoForge mod list
+* Improve performance of CodeChickenLib integration
+* Very small optimization for entity rendering
+* Handle air blocks that are set not to be invisible the same way as vanilla (no mods are known to rely on this, just a defensive fix)
+* Add initial automated tests (not useful for players, but can be used to detect regressions)
+* (1.21) Tweak BakedQuad mixin to possibly fix issues loading in dev on Architectury Loom
+
 ## 0.3.28
 
 Hotfix for 1.20.1 to fix crashes if the mod is loaded on a dedicated server. (Note that there is no benefit to having Embeddium installed on your server.)
