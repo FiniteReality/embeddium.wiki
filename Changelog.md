@@ -1,6 +1,6 @@
 ## 0.3.29, 1.0.9
 
-This update includes several bugfixes. (1.0.8 was skipped to keep the version numbers more aligned)
+This update includes several bugfixes & minor feature enhancements. (1.0.8 was skipped to keep the version numbers more aligned)
 
 * Allow smooth lighting to be used on any fluid that doesn't emit light, not just water
 * Add a fullscreen resolution slider (if Rubidium/Embeddium Extra is not installed)
