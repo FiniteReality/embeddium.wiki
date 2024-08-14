@@ -1,3 +1,8 @@
+## 0.3.30, 1.0.10
+
+* Fix compatibility issue with addons that rely on mixing into options classes instead of using the API
+* Fix an issue with z-fighting when the (Neo)Forge light pipeline is enabled
+
 ## 0.3.29, 1.0.9
 
 This update includes several bugfixes & minor feature enhancements. (1.0.8 was skipped to keep the version numbers more aligned)
