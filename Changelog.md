@@ -1,3 +1,7 @@
+## 0.3.31, 1.0.11
+
+* Fix another case of z-fighting on modded models using layered quads
+
 ## 0.3.30, 1.0.10
 
 * Fix compatibility issue with addons that rely on mixing into options classes instead of using the API
