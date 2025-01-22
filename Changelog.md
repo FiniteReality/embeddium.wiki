@@ -1,3 +1,8 @@
+## 1.0.12
+
+* Update repo links/etc after maintainer change.
+* Improve performance by selecting quad render pass based on the texture of the quad.
+
 ## 0.3.31, 1.0.11
 
 * Fix another case of z-fighting on modded models using layered quads
