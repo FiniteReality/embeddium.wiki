@@ -1,3 +1,8 @@
+## 1.0.14
+
+* Implement an adaptive algorithm for CPU render-ahead limiting. This should prevent hangs on older Intel iGPUs without requiring specific driver versions.
+* Fix a bug where Intel iGPU drivers were getting incorrectly detected, preventing some users from playing the game.
+
 ## 1.0.13
 
 * Fix a bug where chunk vertex consumers weren't properly flushed before changing materials
