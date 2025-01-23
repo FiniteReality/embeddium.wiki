@@ -1,3 +1,9 @@
+## 1.0.13
+
+* Fix a bug where chunk vertex consumers weren't properly flushed before changing materials
+  * This should fix [Cable Facades](https://modrinth.com/mod/cable-facades) from rendering incorrectly.
+* Fix a bug which might cause memory corruption when rendering certain models, leading to hard to diagnose crashes.
+
 ## 1.0.12
 
 * Update repo links/etc after maintainer change.
