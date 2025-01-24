@@ -1,3 +1,7 @@
+## 1.0.15
+
+* Fix excessive growth in chunk mesh buffers. This should lower memory pressure slightly.
+
 ## 1.0.14
 
 * Implement an adaptive algorithm for CPU render-ahead limiting. This should prevent hangs on older Intel iGPUs without requiring specific driver versions.
